@@ -68,14 +68,15 @@ class _InstaLoginViewState extends State<InstaLoginView> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text(
-          'Instagram login',
-          style: TextStyle(fontWeight: FontWeight.w500),
-        ),
-        automaticallyImplyLeading: false,
-        centerTitle: true,
-      ),
+      appBar: InstaApi.config.appBar ??
+          AppBar(
+            title: const Text(
+              'Instagram login',
+              style: TextStyle(fontWeight: FontWeight.w500),
+            ),
+            automaticallyImplyLeading: false,
+            centerTitle: true,
+          ),
       body: Stack(
         alignment: Alignment.center,
         children: [
